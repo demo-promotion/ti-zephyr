@@ -27,7 +27,7 @@ manifest:
   - name: zephyr
     remote: TexasInstruments
     path: zephyr
-    revision: cicd.v4.4.0.202612221131
+    revision: cicd.v4.4.0.202612221330
     import:
       name-allowlist:
       - cmsis
