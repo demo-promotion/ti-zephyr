@@ -14,3 +14,4 @@
 # Tell linguist that generated files should not be included in the
 # language statistics.
 *.svg linguist-generated
+
